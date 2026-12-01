@@ -38,12 +38,12 @@ Estudiante de 9no semestre de **Licenciatura en Informática** en la **UNSIS** (
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
-| [**Gaceta Universitaria**](https://github.com/isYeibby/gaceta-universitaria) | Práctica serverless en AWS con 7 funciones Lambda, Cognito, S3 y despliegue con CodeBuild. | `AWS Lambda` `S3` `Cognito` `CodeBuild` |
+| [**Gaceta Universitaria**](https://github.com/isYeibby/gaceta-universitaria) | Proyecto de aprendizaje en AWS con S3, DynamoDB, Lambda, CloudFront, CloudWatch, Cognito y Bedrock (pendiente API Gateway y CI/CD). | `AWS Lambda` `S3` `DynamoDB` `Cognito` `Bedrock` |
 | **Chatbot ICAPET** *(Estancia)* | Chatbot en WhatsApp desplegado en equipo de la institución para atención en horario laboral y organización automática de expedientes en Google Drive. | `Node.js` `BuilderBot` `Baileys` `Drive API` |
-| [**ANDRÓMEDA//OS**](https://github.com/isYeibby/Andromeda) | Plataforma web de visualización de métricas musicales integrada con la API de Spotify y Docker Compose. | `React` `Express` `Spotify API` `Docker` |
-| [**Steam Library Viewer**](https://github.com/isYeibby/steam_tool) | Aplicación web Material Design 3 para consultar y exportar bibliotecas públicas de Steam. | `Python` `FastAPI` `JavaScript` `Steam API` |
-| [**My Portfolio**](https://github.com/isYeibby/my_portfolio) | Portafolio web personal en React, Vite y Tailwind CSS ([ver en línea](https://isyeibby.github.io/my_portfolio/)). | `React` `Vite` `Tailwind CSS` |
-| [**PokeGames**](https://github.com/isYeibby/PokeGames) & [**SpicyApp**](https://github.com/isYeibby/SpicyApp) | Catálogo visual de entregas de Pokémon en Vue 3 y aplicación móvil nativa en Kotlin. | `Vue 3` `Kotlin` `Android` |
+| [**Steam Library Viewer**](https://github.com/isYeibby/steam_tool) | App web para estadísticas de Steam: juegos más jugados, categorías, recomendaciones, búsqueda de amigos por UID y favoritos. | `Python` `FastAPI` `JavaScript` `Steam API` |
+| [**My Portfolio**](https://github.com/isYeibby/my_portfolio) | Portafolio web personal en React, Vite y Tailwind CSS con sistema de temas Latte, Slate y Plum ([ver en línea](https://isyeibby.github.io/my_portfolio/)). | `React` `Vite` `Tailwind CSS` |
+| [**SpicyApp**](https://github.com/isYeibby/SpicyApp) & [**PokeGames**](https://github.com/isYeibby/PokeGames) | Prototipo Android en Kotlin con Firebase (offline/sync y push) para recetas/compras, y catálogo visual de Pokémon en Vue 3. | `Kotlin` `Firebase` `Vue 3` |
+| [**ANDRÓMEDA//OS**](https://github.com/isYeibby/Andromeda) *(Archivado)* | Dashboard experimental conectado a la API de Spotify para métricas musicales (actualmente limitado por cambios de la API). | `React` `Express` `Spotify API` `Docker` |
 
 ---
 
