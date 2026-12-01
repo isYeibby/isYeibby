@@ -1,26 +1,26 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="YEIBBY — 90s City Pop Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="YEIBBY — Tactical Slate-Indigo Banner" width="100%" />
 </div>
 
 <br />
 
 <p align="center">
   <a href="https://isyeibby.github.io/my_portfolio/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0b1026?style=for-the-badge&logo=vercel&logoColor=00e5ff&labelColor=ff4d8d" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-262b3d?style=for-the-badge&logo=vercel&logoColor=e6ecff&labelColor=1e66f5" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/yeibby">
-    <img src="https://img.shields.io/badge/LINKEDIN-0b1026?style=for-the-badge&logo=linkedin&logoColor=edf2f4&labelColor=1d2452" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-262b3d?style=for-the-badge&logo=linkedin&logoColor=7aa2f7&labelColor=30364d" alt="LinkedIn" />
   </a>
   <a href="mailto:yohanfrecss@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0b1026?style=for-the-badge&logo=gmail&logoColor=edf2f4&labelColor=1d2452" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-262b3d?style=for-the-badge&logo=gmail&logoColor=f7768e&labelColor=30364d" alt="Email" />
   </a>
   <a href="https://discord.com/users/yeibbyskl">
-    <img src="https://img.shields.io/badge/DISCORD-0b1026?style=for-the-badge&logo=discord&logoColor=edf2f4&labelColor=1d2452" alt="Discord" />
+    <img src="https://img.shields.io/badge/DISCORD-262b3d?style=for-the-badge&logo=discord&logoColor=bb9af7&labelColor=30364d" alt="Discord" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=isYeibby&color=ff4d8d&style=flat-square&label=VISITS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=isYeibby&color=1e66f5&style=flat-square&label=VISITS" alt="Profile Views" />
 </p>
 
 ---
@@ -70,12 +70,12 @@ Estudiante de 9no semestre de **Licenciatura en Informática** en la **UNSIS** (
 ### 統計 · GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=isYeibby&show_icons=true&bg_color=0b1026&title_color=00e5ff&icon_color=ff4d8d&text_color=edf2f4&border_color=2b2d6e&hide_border=false" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=isYeibby&layout=compact&bg_color=0b1026&title_color=00e5ff&text_color=edf2f4&border_color=2b2d6e&hide_border=false" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=isYeibby&show_icons=true&bg_color=262b3d&title_color=7aa2f7&icon_color=f43f6e&text_color=e6ecff&border_color=454d6b&hide_border=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=isYeibby&layout=compact&bg_color=262b3d&title_color=7aa2f7&text_color=e6ecff&border_color=454d6b&hide_border=false" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=isYeibby&background=0b1026&ring=ff4d8d&fire=00e5ff&currStreakLabel=edf2f4&sideLabels=edf2f4&currStreakNum=edf2f4&sideNums=edf2f4&dates=94a3b8&border=2b2d6e" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=isYeibby&background=262b3d&ring=f43f6e&fire=5eead4&currStreakLabel=e6ecff&sideLabels=e6ecff&currStreakNum=e6ecff&sideNums=e6ecff&dates=a8b3d6&border=454d6b" alt="GitHub Streak" />
 </div>
 
 ---
@@ -85,5 +85,5 @@ Estudiante de 9no semestre de **Licenciatura en Informática** en la **UNSIS** (
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b1e,45:2d1654,80:c92a76,100:00e5ff&height=110&section=footer&animation=fadeIn&reversal=true" alt="City Pop Footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:262b3d,40:30364d,75:8839ef,100:f43f6e&height=105&section=footer&animation=fadeIn&reversal=true" alt="Slate-Indigo Footer" width="100%" />
 </div>

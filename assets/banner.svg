@@ -1,183 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="YEIBBY — 90s City Pop Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="YEIBBY — Tactical Slate-Indigo Banner">
   <defs>
-    <!-- Twilight City Pop Sky -->
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#070b1e"/>
-      <stop offset="45%" stop-color="#151a45"/>
-      <stop offset="74%" stop-color="#4b1c5c"/>
-      <stop offset="93%" stop-color="#c92a76"/>
-      <stop offset="100%" stop-color="#ff4d8d"/>
+    <!-- Daytime-Readable Slate-Indigo Base (#262B3D, no pure black) -->
+    <linearGradient id="slateBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#222738"/>
+      <stop offset="55%" stop-color="#262B3D"/>
+      <stop offset="100%" stop-color="#2D263E"/>
     </linearGradient>
 
-    <!-- Retro Sunset Sun -->
-    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffe57f"/>
-      <stop offset="48%" stop-color="#ff7aa2"/>
-      <stop offset="100%" stop-color="#f72585"/>
-    </linearGradient>
-
-    <!-- Night Bay Water -->
-    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1d1145"/>
-      <stop offset="35%" stop-color="#0d1230"/>
-      <stop offset="100%" stop-color="#060918"/>
-    </linearGradient>
-
-    <!-- Sun Horizon Glow -->
-    <radialGradient id="sunGlow" cx="50%" cy="68%" r="36%">
-      <stop offset="0%" stop-color="#ff4d8d" stop-opacity="0.45"/>
-      <stop offset="55%" stop-color="#7b2cbf" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#070b1e" stop-opacity="0"/>
+    <!-- Subtle ambient color bloom -->
+    <radialGradient id="blueBloom" cx="22%" cy="55%" r="36%">
+      <stop offset="0%" stop-color="#7AA2F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#262B3D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="crimsonBloom" cx="80%" cy="45%" r="36%">
+      <stop offset="0%" stop-color="#F43F6E" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#262B3D" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Subtle Cyan-Pink Frame -->
-    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#ff4d8d" stop-opacity="0.82"/>
-      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.72"/>
+    <!-- Translucent Architectural Planes (inspired by personal style showcase) -->
+    <linearGradient id="planeBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7AA2F7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1E66F5" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="planeCrimson" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F43F6E" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#D20F39" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="planeViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BB9AF7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8839EF" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="planeFrieren" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7DCFFF" stop-opacity="0.06"/>
     </linearGradient>
 
-    <!-- Clip rounded card -->
-    <clipPath id="cardClip">
-      <rect x="0" y="0" width="1200" height="320" rx="14"/>
-    </clipPath>
-
-    <!-- True transparent sun stripes mask -->
-    <mask id="sunSliceMask">
-      <rect x="0" y="0" width="1200" height="218" fill="#ffffff"/>
-      <rect x="490" y="176" width="220" height="3" fill="#000000"/>
-      <rect x="490" y="187" width="220" height="4.5" fill="#000000"/>
-      <rect x="490" y="200" width="220" height="6" fill="#000000"/>
-      <rect x="490" y="213" width="220" height="6" fill="#000000"/>
-    </mask>
-
-    <!-- True transparent crescent moon mask -->
-    <mask id="moonMask">
-      <rect x="-30" y="-30" width="60" height="60" fill="#ffffff"/>
-      <circle cx="7" cy="-4" r="12" fill="#000000"/>
-    </mask>
-
-    <!-- Subtle VHS scanlines -->
-    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#000000" fill-opacity="0.15"/>
+    <!-- Tactical 48px Blueprint Grid -->
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#454D6B" stroke-width="0.8" stroke-opacity="0.38"/>
     </pattern>
+
+    <!-- Crisp 0px / slight sharp frame -->
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="4"/>
+    </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Sky background -->
-    <rect x="0" y="0" width="1200" height="220" fill="url(#sky)"/>
-    <rect x="0" y="0" width="1200" height="220" fill="url(#sunGlow)"/>
+    <!-- Base Slate-Indigo Canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#slateBg)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#grid)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#blueBloom)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#crimsonBloom)"/>
 
-    <!-- Starfield -->
-    <g fill="#e0f2fe">
-      <circle cx="92" cy="44" r="1.2" opacity="0.85"/>
-      <circle cx="164" cy="28" r="1" opacity="0.6"/>
-      <circle cx="240" cy="68" r="1.4" opacity="0.75"/>
-      <circle cx="318" cy="36" r="1" opacity="0.5"/>
-      <circle cx="412" cy="52" r="1.1" opacity="0.7"/>
-      <circle cx="485" cy="24" r="1.5" opacity="0.8"/>
-      <circle cx="695" cy="30" r="1.3" opacity="0.75"/>
-      <circle cx="774" cy="56" r="1" opacity="0.6"/>
-      <circle cx="852" cy="26" r="1.5" opacity="0.85"/>
-      <circle cx="940" cy="62" r="1.1" opacity="0.65"/>
-      <circle cx="1038" cy="38" r="1.4" opacity="0.8"/>
-      <circle cx="1120" cy="70" r="1" opacity="0.55"/>
+    <!-- Left Architectural Translucent Planes -->
+    <g>
+      <polygon points="36,158 188,82 304,142 152,218" fill="url(#planeBlue)" stroke="#7AA2F7" stroke-opacity="0.55" stroke-width="1"/>
+      <polygon points="108,210 238,144 334,194 204,260" fill="url(#planeFrieren)" stroke="#5EEAD4" stroke-opacity="0.5" stroke-width="1"/>
+      <line x1="20" y1="226" x2="348" y2="62" stroke="#A8B3D6" stroke-opacity="0.22" stroke-width="0.9"/>
+      <line x1="76" y1="90" x2="296" y2="274" stroke="#A8B3D6" stroke-opacity="0.18" stroke-width="0.9"/>
     </g>
 
-    <!-- Crisp Crescent Moon (true mask) -->
-    <g transform="translate(1070, 56)" opacity="0.9">
-      <circle cx="0" cy="0" r="14" fill="#e0f2fe" mask="url(#moonMask)"/>
+    <!-- Right Architectural Translucent Planes -->
+    <g>
+      <polygon points="886,120 1032,54 1152,118 1006,184" fill="url(#planeViolet)" stroke="#BB9AF7" stroke-opacity="0.55" stroke-width="1"/>
+      <polygon points="846,186 984,124 1094,182 956,244" fill="url(#planeCrimson)" stroke="#F43F6E" stroke-opacity="0.6" stroke-width="1"/>
+      <line x1="824" y1="252" x2="1174" y2="78" stroke="#A8B3D6" stroke-opacity="0.22" stroke-width="0.9"/>
+      <line x1="910" y1="44" x2="1120" y2="262" stroke="#A8B3D6" stroke-opacity="0.18" stroke-width="0.9"/>
     </g>
 
-    <!-- City Pop Striped Sunset Sun (cleanly masked inside circle) -->
-    <circle cx="600" cy="224" r="82" fill="url(#sun)" mask="url(#sunSliceMask)"/>
-
-    <!-- Distant Dusk Mountains -->
-    <path d="M0 218 L110 198 L245 212 L380 202 L505 218 L695 218 L830 200 L975 210 L1100 194 L1200 212 L1200 220 L0 220 Z" fill="#231242" opacity="0.85"/>
-
-    <!-- Minimalist Tokyo Bay Skyline Left -->
-    <g fill="#0b1029">
-      <rect x="0" y="156" width="46" height="64"/>
-      <rect x="42" y="132" width="38" height="88"/>
-      <rect x="76" y="168" width="32" height="52"/>
-      <rect x="104" y="144" width="44" height="76"/>
-      <rect x="144" y="176" width="52" height="44"/>
-      <rect x="192" y="158" width="34" height="62"/>
-      <rect x="224" y="186" width="48" height="34"/>
-      <rect x="60" y="114" width="2" height="20"/>
+    <!-- Tactical Registration Crosshairs (+) -->
+    <g stroke="#A8B3D6" stroke-opacity="0.5" stroke-width="1">
+      <path d="M 332 94 h 12 M 338 88 v 12"/>
+      <path d="M 852 228 h 12 M 858 222 v 12"/>
+      <path d="M 244 264 h 10 M 249 259 v 10"/>
+      <path d="M 944 62 h 10 M 949 57 v 10"/>
     </g>
 
-    <!-- Minimalist Tokyo Bay Skyline Right -->
-    <g fill="#0b1029">
-      <rect x="935" y="186" width="44" height="34"/>
-      <rect x="976" y="162" width="38" height="58"/>
-      <rect x="1010" y="174" width="46" height="46"/>
-      <rect x="1052" y="138" width="42" height="82"/>
-      <rect x="1090" y="160" width="34" height="60"/>
-      <rect x="1120" y="126" width="44" height="94"/>
-      <rect x="1160" y="154" width="40" height="66"/>
-      <rect x="1141" y="108" width="2" height="20"/>
+    <!-- Center Subtle Elevation Frame for Crisp Typography -->
+    <rect x="344" y="64" width="512" height="192" fill="#262B3D" fill-opacity="0.72" stroke="#454D6B" stroke-width="1"/>
+
+    <!-- Four Tactical Corner Accents on Center Panel (Blue / Crimson / Violet / Frieren) -->
+    <path d="M 344 80 V 64 H 360" fill="none" stroke="#7AA2F7" stroke-width="2.2"/>
+    <path d="M 840 64 H 856 V 80" fill="none" stroke="#F43F6E" stroke-width="2.2"/>
+    <path d="M 344 240 V 256 H 360" fill="none" stroke="#BB9AF7" stroke-width="2.2"/>
+    <path d="M 840 256 H 856 V 240" fill="none" stroke="#5EEAD4" stroke-width="2.2"/>
+
+    <!-- Top Spectrum Micro-Bar -->
+    <g>
+      <rect x="536" y="88" width="28" height="3" fill="#7AA2F7"/>
+      <rect x="570" y="88" width="28" height="3" fill="#F43F6E"/>
+      <rect x="604" y="88" width="28" height="3" fill="#BB9AF7"/>
+      <rect x="638" y="88" width="28" height="3" fill="#5EEAD4"/>
     </g>
 
-    <!-- Subtle warm cyan/pink city window lights -->
-    <g fill="#00e5ff" opacity="0.55">
-      <rect x="52" y="146" width="14" height="2"/>
-      <rect x="52" y="154" width="10" height="2"/>
-      <rect x="114" y="158" width="16" height="2"/>
-      <rect x="114" y="166" width="12" height="2"/>
-      <rect x="1062" y="152" width="16" height="2"/>
-      <rect x="1130" y="140" width="18" height="2"/>
-      <rect x="1130" y="150" width="12" height="2"/>
-    </g>
-    <g fill="#ff4d8d" opacity="0.65">
-      <rect x="16" y="170" width="12" height="2"/>
-      <rect x="200" y="172" width="14" height="2"/>
-      <rect x="986" y="174" width="14" height="2"/>
-      <rect x="1062" y="164" width="10" height="2"/>
-      <rect x="1170" y="168" width="14" height="2"/>
-    </g>
-
-    <!-- Water Surface -->
-    <rect x="0" y="218" width="1200" height="102" fill="url(#water)"/>
-    <line x1="0" y1="218" x2="1200" y2="218" stroke="#00e5ff" stroke-opacity="0.55" stroke-width="1.2"/>
-
-    <!-- Shimmering Sunset & Neon Water Reflections -->
-    <g fill="#ff4d8d" opacity="0.65">
-      <rect x="528" y="226" width="144" height="3" rx="1.5"/>
-      <rect x="548" y="236" width="104" height="2.5" rx="1.2"/>
-      <rect x="562" y="246" width="76" height="2" rx="1"/>
-      <rect x="574" y="258" width="52" height="2" rx="1" opacity="0.7"/>
-      <rect x="584" y="271" width="32" height="1.8" rx="0.9" opacity="0.5"/>
-    </g>
-    <g fill="#00e5ff" opacity="0.35">
-      <rect x="440" y="232" width="52" height="1.5" rx="0.75"/>
-      <rect x="708" y="232" width="56" height="1.5" rx="0.75"/>
-      <rect x="330" y="248" width="70" height="1.5" rx="0.75"/>
-      <rect x="810" y="248" width="64" height="1.5" rx="0.75"/>
-      <rect x="180" y="266" width="85" height="1.2" rx="0.6"/>
-      <rect x="945" y="266" width="80" height="1.2" rx="0.6"/>
-    </g>
-
-    <!-- Subtle Kanji Corner Marks -->
-    <text x="32" y="42" fill="#4cc9f0" fill-opacity="0.78" font-family="'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="14" letter-spacing="4">夜 · 記録</text>
-    <text x="1168" y="298" text-anchor="end" fill="#ff7aa2" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3">199X // VHS</text>
-
-    <!-- Main Title positioned cleanly in dark twilight sky above sun -->
+    <!-- Main Title -->
     <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="800" text-anchor="middle">
-      <text x="598" y="102" fill="#00e5ff" fill-opacity="0.55" font-size="66" letter-spacing="18">YEIBBY</text>
-      <text x="602" y="102" fill="#ff4d8d" fill-opacity="0.55" font-size="66" letter-spacing="18">YEIBBY</text>
-      <text x="600" y="102" fill="#f8fafc" font-size="66" letter-spacing="18">YEIBBY</text>
+      <text x="598.5" y="166" fill="#7AA2F7" fill-opacity="0.38" font-size="64" letter-spacing="16">YEIBBY</text>
+      <text x="601.5" y="166" fill="#F43F6E" fill-opacity="0.38" font-size="64" letter-spacing="16">YEIBBY</text>
+      <text x="600" y="166" fill="#E6ECFF" font-size="64" letter-spacing="16">YEIBBY</text>
     </g>
 
-    <!-- Crisp high-contrast subtitle in midnight sky -->
-    <text x="600" y="136" text-anchor="middle" fill="#e0f2fe" fill-opacity="0.95" font-family="'Noto Sans JP', system-ui, sans-serif" font-size="14" letter-spacing="5">
+    <!-- Subtitle -->
+    <text x="600" y="206" text-anchor="middle" fill="#A8B3D6" font-family="'Noto Sans JP', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="4">
       イェイビー  ·  LINUX · CLOUD · SOFTWARE
     </text>
 
-    <!-- Subtle scanlines overlay -->
-    <rect x="0" y="0" width="1200" height="320" fill="url(#scanlines)"/>
+    <!-- Understated Kanji & Technical Corner Marks -->
+    <text x="28" y="38" fill="#7AA2F7" fill-opacity="0.88" font-family="'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="13" letter-spacing="4">夜 · 記録</text>
+    <text x="1172" y="38" text-anchor="end" fill="#5EEAD4" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">SLATE // 262B3D</text>
+    <text x="28" y="294" fill="#A8B3D6" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">OAXACA · MX</text>
+    <text x="1172" y="294" text-anchor="end" fill="#F7768E" fill-opacity="0.85" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="3">199X</text>
 
-    <!-- Crisp outer frame -->
-    <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="url(#frameGrad)" stroke-width="1.5"/>
+    <!-- Outer Hairline Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="3.5" fill="none" stroke="#454D6B" stroke-width="1.5"/>
   </g>
 </svg>
